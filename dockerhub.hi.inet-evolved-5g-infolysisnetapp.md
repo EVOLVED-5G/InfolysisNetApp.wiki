@@ -678,4 +678,4 @@
 |LOW|[CVE-2022-1796](https://nvd.nist.gov/vuln/detail/CVE-2022-1796)|vim: Use After Free|xxd|2:8.0.1453-1ubuntu1.8||
 |LOW|[CVE-2022-1898](https://nvd.nist.gov/vuln/detail/CVE-2022-1898)|vim: use-after-free in find_pattern_in_path() in search.c|xxd|2:8.0.1453-1ubuntu1.8||
 ***
-Date: 2022-07-04
+Date: 2022-07-05
