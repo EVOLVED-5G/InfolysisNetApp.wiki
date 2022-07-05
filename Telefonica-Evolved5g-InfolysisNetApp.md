@@ -467,4 +467,4 @@
 |LOW|[NSWG-ECO-445](https://nvd.nist.gov/vuln/detail/NSWG-ECO-445)|Out-of-bounds Read|utile|0.2.1||
 |UNKNOWN|[NSWG-ECO-487](https://nvd.nist.gov/vuln/detail/NSWG-ECO-487)|Arbitrary File Write Through Archive Extraction|bower|1.8.0|>=1.8.7|
 ***
-Date: 2022-07-04
+Date: 2022-07-05
