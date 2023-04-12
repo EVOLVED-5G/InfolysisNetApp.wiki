@@ -6,10 +6,10 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 54 |
-| HIGH | 178 |
-| MEDIUM | 167 |
-| LOW | 48 |
+| CRITICAL | 61 |
+| HIGH | 202 |
+| MEDIUM | 177 |
+| LOW | 47 |
 | UNKNOWN | 1 |
 
 ***
@@ -34,9 +34,12 @@
 |CRITICAL|[CVE-2019-10744](https://nvd.nist.gov/vuln/detail/CVE-2019-10744)|nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties|lodash|3.10.1|4.17.12|
 |CRITICAL|[CVE-2019-10744](https://nvd.nist.gov/vuln/detail/CVE-2019-10744)|nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties|lodash|3.7.0|4.17.12|
 |CRITICAL|[CVE-2019-10744](https://nvd.nist.gov/vuln/detail/CVE-2019-10744)|nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties|lodash|4.17.10|4.17.12|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.10|1.2.6|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.8|1.2.6|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|1.2.0|1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.10|0.2.4, 1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.8|0.2.4, 1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|1.2.0|0.2.4, 1.2.6|
+|CRITICAL|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.4.4|1.12.1|
+|CRITICAL|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.7.0|1.12.1|
+|CRITICAL|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.9.1|1.12.1|
 |CRITICAL|[CVE-2020-28282](https://nvd.nist.gov/vuln/detail/CVE-2020-28282)|nodejs-getobject: Prototype pollution could result in DoS and RCE|getobject|0.1.0|1.0.0|
 |CRITICAL|[CVE-2021-3918](https://nvd.nist.gov/vuln/detail/CVE-2021-3918)|nodejs-json-schema: Prototype pollution vulnerability|json-schema|0.2.3|0.4.0|
 |CRITICAL|[CVE-2019-10744](https://nvd.nist.gov/vuln/detail/CVE-2019-10744)|nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties|lodash|3.10.1|4.17.12|
@@ -44,18 +47,20 @@
 |CRITICAL|[CVE-2019-10744](https://nvd.nist.gov/vuln/detail/CVE-2019-10744)|nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties|lodash|4.17.4|4.17.12|
 |CRITICAL|[CVE-2019-10744](https://nvd.nist.gov/vuln/detail/CVE-2019-10744)|nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties|lodash|4.3.0|4.17.12|
 |CRITICAL|[CVE-2019-10744](https://nvd.nist.gov/vuln/detail/CVE-2019-10744)|nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties|lodash|4.6.1|4.17.12|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.8|1.2.6|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|1.2.0|1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.8|0.2.4, 1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|1.2.0|0.2.4, 1.2.6|
+|CRITICAL|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.6.0|1.12.1|
 |CRITICAL|[CVE-2020-14001](https://nvd.nist.gov/vuln/detail/CVE-2020-14001)|rubygem-kramdown: processing template options inside documents allows unintended read access or embe|kramdown|1.17.0|>= 2.3.0|
 |CRITICAL|[CVE-2021-28834](https://nvd.nist.gov/vuln/detail/CVE-2021-28834)|rubygem-kramdown: allows arbitrary classes to be instantiated|kramdown|1.17.0|>= 2.3.1|
 |CRITICAL|[CVE-2018-3750](https://nvd.nist.gov/vuln/detail/CVE-2018-3750)|nodejs-deep-extend: Prototype pollution can allow attackers to modify object properties|deep-extend|0.4.1|0.5.1|
 |CRITICAL|[CVE-2021-3918](https://nvd.nist.gov/vuln/detail/CVE-2021-3918)|nodejs-json-schema: Prototype pollution vulnerability|json-schema|0.2.3|0.4.0|
+|CRITICAL|[CVE-2022-37601](https://nvd.nist.gov/vuln/detail/CVE-2022-37601)|loader-utils: prototype pollution in function parseQuery in parseQuery.js|loader-utils|0.2.16|1.4.1, 2.0.3|
 |CRITICAL|[CVE-2019-10744](https://nvd.nist.gov/vuln/detail/CVE-2019-10744)|nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties|lodash|4.16.6|4.17.12|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.10|1.2.6|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.8|1.2.6|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|1.2.0|1.2.6|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.8|1.2.6|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|1.2.0|1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.10|0.2.4, 1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.8|0.2.4, 1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|1.2.0|0.2.4, 1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.8|0.2.4, 1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|1.2.0|0.2.4, 1.2.6|
 |CRITICAL|[CVE-2021-42740](https://nvd.nist.gov/vuln/detail/CVE-2021-42740)|The shell-quote package before 1.7.3 for Node.js allows command inject ...|shell-quote|1.6.1|1.7.3|
 |CRITICAL|[CVE-2018-1000620](https://nvd.nist.gov/vuln/detail/CVE-2018-1000620)|nodejs-cryptiles: Insecure randomness causes the randomDigits() function returns a pseudo-random dat|cryptiles|3.1.2|>=4.1.2|
 |CRITICAL|[CVE-2020-12265](https://nvd.nist.gov/vuln/detail/CVE-2020-12265)|Path Traversal in decompress|decompress|3.0.0|4.2.1|
@@ -69,10 +74,13 @@
 |CRITICAL|[CVE-2019-10744](https://nvd.nist.gov/vuln/detail/CVE-2019-10744)|nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties|lodash|3.7.0|4.17.12|
 |CRITICAL|[CVE-2019-10744](https://nvd.nist.gov/vuln/detail/CVE-2019-10744)|nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties|lodash|4.6.1|4.17.12|
 |CRITICAL|[CVE-2019-10744](https://nvd.nist.gov/vuln/detail/CVE-2019-10744)|nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties|lodash.template|3.6.2|4.5.0|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.8|1.2.6|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|1.2.0|1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|0.0.8|0.2.4, 1.2.6|
+|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|minimist: prototype pollution|minimist|1.2.0|0.2.4, 1.2.6|
 |CRITICAL|[CVE-2021-42740](https://nvd.nist.gov/vuln/detail/CVE-2021-42740)|The shell-quote package before 1.7.3 for Node.js allows command inject ...|shell-quote|1.6.1|1.7.3|
-|HIGH|[CVE-2021-43138](https://nvd.nist.gov/vuln/detail/CVE-2021-43138)|Prototype Pollution in async|async|2.6.1|2.6.4, 3.2.2|
+|CRITICAL|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.6.0|1.12.1|
+|CRITICAL|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.7.0|1.12.1|
+|HIGH|[CVE-2021-43138](https://nvd.nist.gov/vuln/detail/CVE-2021-43138)|async: Prototype Pollution in async|async|2.6.1|2.6.4, 3.2.2|
+|HIGH|[CVE-2017-20165](https://nvd.nist.gov/vuln/detail/CVE-2017-20165)|A vulnerability classified as problematic has been found in debug-js d ...|debug|2.2.0|3.1.0, 2.6.9|
 |HIGH|[CVE-2020-7729](https://nvd.nist.gov/vuln/detail/CVE-2020-7729)|The package grunt before 1.3.0 are vulnerable to Arbitrary Code Execut ...|grunt|0.4.5|1.3.0|
 |HIGH|[CVE-2022-1537](https://nvd.nist.gov/vuln/detail/CVE-2022-1537)|gruntjs: race condition leading to arbitrary file write|grunt|0.4.5|1.5.3|
 |HIGH|[CVE-2020-7729](https://nvd.nist.gov/vuln/detail/CVE-2020-7729)|The package grunt before 1.3.0 are vulnerable to Arbitrary Code Execut ...|grunt|1.0.3|1.3.0|
@@ -123,25 +131,31 @@
 |HIGH|[CVE-2022-21680](https://nvd.nist.gov/vuln/detail/CVE-2022-21680)|marked: regular expression block.def may lead Denial of Service|marked|0.2.10|4.0.10|
 |HIGH|[CVE-2022-21681](https://nvd.nist.gov/vuln/detail/CVE-2022-21681)|marked: regular expression inline.reflinkSearch may lead Denial of Service|marked|0.2.10|4.0.10|
 |HIGH|[CVE-2016-10540](https://nvd.nist.gov/vuln/detail/CVE-2016-10540)|Minimatch is a minimal matching utility that works by converting glob  ...|minimatch|0.2.14|3.0.2|
+|HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|nodejs-minimatch: ReDoS via the braceExpand function|minimatch|0.2.14|3.0.5|
 |HIGH|[NSWG-ECO-118](https://nvd.nist.gov/vuln/detail/NSWG-ECO-118)|Regular Expression Denial of Service|minimatch|0.2.14|>=3.0.2|
 |HIGH|[CVE-2016-10540](https://nvd.nist.gov/vuln/detail/CVE-2016-10540)|Minimatch is a minimal matching utility that works by converting glob  ...|minimatch|0.3.0|3.0.2|
+|HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|nodejs-minimatch: ReDoS via the braceExpand function|minimatch|0.3.0|3.0.5|
 |HIGH|[NSWG-ECO-118](https://nvd.nist.gov/vuln/detail/NSWG-ECO-118)|Regular Expression Denial of Service|minimatch|0.3.0|>=3.0.2|
 |HIGH|[CVE-2016-10540](https://nvd.nist.gov/vuln/detail/CVE-2016-10540)|Minimatch is a minimal matching utility that works by converting glob  ...|minimatch|2.0.10|3.0.2|
+|HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|nodejs-minimatch: ReDoS via the braceExpand function|minimatch|2.0.10|3.0.5|
 |HIGH|[NSWG-ECO-118](https://nvd.nist.gov/vuln/detail/NSWG-ECO-118)|Regular Expression Denial of Service|minimatch|2.0.10|>=3.0.2|
+|HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|nodejs-minimatch: ReDoS via the braceExpand function|minimatch|3.0.4|3.0.5|
 |HIGH|[CVE-2017-1000048](https://nvd.nist.gov/vuln/detail/CVE-2017-1000048)|nodejs-qs: Prototype override protection bypass|qs|5.1.0|6.3.2, 6.2.3, 6.1.2, 6.0.4|
+|HIGH|[CVE-2022-24999](https://nvd.nist.gov/vuln/detail/CVE-2022-24999)|express: "qs" prototype poisoning causes the hang of the node process|qs|5.1.0|6.2.4, 6.3.3, 6.4.1, 6.5.3, 6.6.1, 6.7.3, 6.8.3, 6.9.7, 6.10.3|
 |HIGH|[CVE-2017-1000048](https://nvd.nist.gov/vuln/detail/CVE-2017-1000048)|nodejs-qs: Prototype override protection bypass|qs|5.2.0|6.3.2, 6.2.3, 6.1.2, 6.0.4|
+|HIGH|[CVE-2022-24999](https://nvd.nist.gov/vuln/detail/CVE-2022-24999)|express: "qs" prototype poisoning causes the hang of the node process|qs|5.2.0|6.2.4, 6.3.3, 6.4.1, 6.5.3, 6.6.1, 6.7.3, 6.8.3, 6.9.7, 6.10.3|
+|HIGH|[CVE-2022-24999](https://nvd.nist.gov/vuln/detail/CVE-2022-24999)|express: "qs" prototype poisoning causes the hang of the node process|qs|6.5.2|6.2.4, 6.3.3, 6.4.1, 6.5.3, 6.6.1, 6.7.3, 6.8.3, 6.9.7, 6.10.3|
 |HIGH|[CVE-2022-0144](https://nvd.nist.gov/vuln/detail/CVE-2022-0144)|nodejs-shelljs: improper privilege management|shelljs|0.3.0|0.8.5|
 |HIGH|[CVE-2021-33623](https://nvd.nist.gov/vuln/detail/CVE-2021-33623)|nodejs-trim-newlines: ReDoS in .end() method|trim-newlines|1.0.0|4.0.1, 3.0.1|
 |HIGH|[CVE-2015-8857](https://nvd.nist.gov/vuln/detail/CVE-2015-8857)|The uglify-js package before 2.4.24 for Node.js does not properly acco ...|uglify-js|2.3.6|>= 2.4.24|
-|HIGH|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.4.4|1.12.1|
-|HIGH|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.7.0|1.12.1|
-|HIGH|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.9.1|1.12.1|
 |HIGH|[CVE-2020-7662](https://nvd.nist.gov/vuln/detail/CVE-2020-7662)|npmjs-websocket-extensions: ReDoS vulnerability in Sec-WebSocket-Extensions parser|websocket-extensions|0.1.3|0.1.4|
-|HIGH|[CVE-2021-43138](https://nvd.nist.gov/vuln/detail/CVE-2021-43138)|Prototype Pollution in async|async|2.1.4|2.6.4, 3.2.2|
+|HIGH|[CVE-2021-43138](https://nvd.nist.gov/vuln/detail/CVE-2021-43138)|async: Prototype Pollution in async|async|2.1.4|2.6.4, 3.2.2|
 |HIGH|[CVE-2017-18077](https://nvd.nist.gov/vuln/detail/CVE-2017-18077)|nodejs-brace-expansion: Regular expression denial of service|brace-expansion|1.1.6|1.1.7|
+|HIGH|[CVE-2017-20165](https://nvd.nist.gov/vuln/detail/CVE-2017-20165)|A vulnerability classified as problematic has been found in debug-js d ...|debug|0.7.4|3.1.0, 2.6.9|
 |HIGH|[CVE-2020-7729](https://nvd.nist.gov/vuln/detail/CVE-2020-7729)|The package grunt before 1.3.0 are vulnerable to Arbitrary Code Execut ...|grunt|1.0.1|1.3.0|
 |HIGH|[CVE-2022-1537](https://nvd.nist.gov/vuln/detail/CVE-2022-1537)|gruntjs: race condition leading to arbitrary file write|grunt|1.0.1|1.5.3|
 |HIGH|[CVE-2022-29167](https://nvd.nist.gov/vuln/detail/CVE-2022-29167)|hawk: REDoS in hawk.utils.parseHost() when parsing Host header|hawk|3.1.3|9.0.1|
+|HIGH|[CVE-2021-3820](https://nvd.nist.gov/vuln/detail/CVE-2021-3820)|inflect vulnerable to Inefficient Regular Expression Complexity|i|0.3.5|0.3.7|
 |HIGH|[GHSA-8j8c-7jfh-h6hx](https://nvd.nist.gov/vuln/detail/GHSA-8j8c-7jfh-h6hx)|Code Injection in js-yaml|js-yaml|3.4.6|3.13.1|
 |HIGH|[GHSA-8j8c-7jfh-h6hx](https://nvd.nist.gov/vuln/detail/GHSA-8j8c-7jfh-h6hx)|Code Injection in js-yaml|js-yaml|3.5.5|3.13.1|
 |HIGH|[CVE-2018-16487](https://nvd.nist.gov/vuln/detail/CVE-2018-16487)|lodash: Prototype pollution in utilities function|lodash|3.10.1|>=4.17.11|
@@ -159,26 +173,32 @@
 |HIGH|[CVE-2018-16487](https://nvd.nist.gov/vuln/detail/CVE-2018-16487)|lodash: Prototype pollution in utilities function|lodash|4.6.1|>=4.17.11|
 |HIGH|[CVE-2020-8203](https://nvd.nist.gov/vuln/detail/CVE-2020-8203)|nodejs-lodash: prototype pollution in zipObjectDeep function|lodash|4.6.1|4.17.20|
 |HIGH|[CVE-2021-23337](https://nvd.nist.gov/vuln/detail/CVE-2021-23337)|nodejs-lodash: command injection via template|lodash|4.6.1|4.17.21|
+|HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|nodejs-minimatch: ReDoS via the braceExpand function|minimatch|3.0.3|3.0.5|
 |HIGH|[CVE-2020-7751](https://nvd.nist.gov/vuln/detail/CVE-2020-7751)|pathval before version 1.1.1 is vulnerable to prototype pollution. ...|pathval|0.1.1|1.1.1|
 |HIGH|[CVE-2017-1000048](https://nvd.nist.gov/vuln/detail/CVE-2017-1000048)|nodejs-qs: Prototype override protection bypass|qs|6.3.0|6.3.2, 6.2.3, 6.1.2, 6.0.4|
+|HIGH|[CVE-2022-24999](https://nvd.nist.gov/vuln/detail/CVE-2022-24999)|express: "qs" prototype poisoning causes the hang of the node process|qs|6.3.0|6.2.4, 6.3.3, 6.4.1, 6.5.3, 6.6.1, 6.7.3, 6.8.3, 6.9.7, 6.10.3|
 |HIGH|[CVE-2022-0144](https://nvd.nist.gov/vuln/detail/CVE-2022-0144)|nodejs-shelljs: improper privilege management|shelljs|0.3.0|0.8.5|
 |HIGH|[CVE-2018-3737](https://nvd.nist.gov/vuln/detail/CVE-2018-3737)|nodejs-sshpk: ReDoS when parsing crafted invalid public keys in lib/formats/ssh.js|sshpk|1.10.2|1.13.2|
 |HIGH|[NSWG-ECO-401](https://nvd.nist.gov/vuln/detail/NSWG-ECO-401)|Denial of Service|sshpk|1.10.2|>=1.13.2|
 |HIGH|[CVE-2017-15010](https://nvd.nist.gov/vuln/detail/CVE-2017-15010)|nodejs-tough-cookie: Regular expression denial of service|tough-cookie|2.3.2|2.3.3|
 |HIGH|[CVE-2021-33623](https://nvd.nist.gov/vuln/detail/CVE-2021-33623)|nodejs-trim-newlines: ReDoS in .end() method|trim-newlines|1.0.0|4.0.1, 3.0.1|
-|HIGH|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.6.0|1.12.1|
 |HIGH|[CVE-2021-32740](https://nvd.nist.gov/vuln/detail/CVE-2021-32740)|rubygem-addressable: ReDoS in templates|addressable|2.6.0|>= 2.8.0|
 |HIGH|[CVE-2019-5484](https://nvd.nist.gov/vuln/detail/CVE-2019-5484)|Path Traversal|bower|1.8.0|>=1.8.8|
 |HIGH|[CVE-2017-18077](https://nvd.nist.gov/vuln/detail/CVE-2017-18077)|nodejs-brace-expansion: Regular expression denial of service|brace-expansion|1.1.6|1.1.7|
+|HIGH|[CVE-2017-20165](https://nvd.nist.gov/vuln/detail/CVE-2017-20165)|A vulnerability classified as problematic has been found in debug-js d ...|debug|2.2.0|3.1.0, 2.6.9|
+|HIGH|[CVE-2017-20165](https://nvd.nist.gov/vuln/detail/CVE-2017-20165)|A vulnerability classified as problematic has been found in debug-js d ...|debug|2.3.2|3.1.0, 2.6.9|
 |HIGH|[CVE-2019-13173](https://nvd.nist.gov/vuln/detail/CVE-2019-13173)|nodejs-fstream: File overwrite in fstream.DirWriter() function|fstream|1.0.10|1.0.12|
 |HIGH|[CVE-2020-28469](https://nvd.nist.gov/vuln/detail/CVE-2020-28469)|nodejs-glob-parent: Regular expression denial of service|glob-parent|2.0.0|5.1.2|
 |HIGH|[CVE-2022-29167](https://nvd.nist.gov/vuln/detail/CVE-2022-29167)|hawk: REDoS in hawk.utils.parseHost() when parsing Host header|hawk|3.1.3|9.0.1|
 |HIGH|[CVE-2020-7788](https://nvd.nist.gov/vuln/detail/CVE-2020-7788)|nodejs-ini: Prototype pollution via malicious INI file|ini|1.3.4|1.3.6|
 |HIGH|[GHSA-8j8c-7jfh-h6hx](https://nvd.nist.gov/vuln/detail/GHSA-8j8c-7jfh-h6hx)|Code Injection in js-yaml|js-yaml|3.6.1|3.13.1|
+|HIGH|[CVE-2022-46175](https://nvd.nist.gov/vuln/detail/CVE-2022-46175)|json5: Prototype Pollution in JSON5 via Parse Method|json5|0.5.0|1.0.2, 2.2.2|
 |HIGH|[CVE-2018-16487](https://nvd.nist.gov/vuln/detail/CVE-2018-16487)|lodash: Prototype pollution in utilities function|lodash|4.16.6|>=4.17.11|
 |HIGH|[CVE-2020-8203](https://nvd.nist.gov/vuln/detail/CVE-2020-8203)|nodejs-lodash: prototype pollution in zipObjectDeep function|lodash|4.16.6|4.17.20|
 |HIGH|[CVE-2021-23337](https://nvd.nist.gov/vuln/detail/CVE-2021-23337)|nodejs-lodash: command injection via template|lodash|4.16.6|4.17.21|
+|HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|nodejs-minimatch: ReDoS via the braceExpand function|minimatch|3.0.3|3.0.5|
 |HIGH|[CVE-2017-1000048](https://nvd.nist.gov/vuln/detail/CVE-2017-1000048)|nodejs-qs: Prototype override protection bypass|qs|6.3.0|6.3.2, 6.2.3, 6.1.2, 6.0.4|
+|HIGH|[CVE-2022-24999](https://nvd.nist.gov/vuln/detail/CVE-2022-24999)|express: "qs" prototype poisoning causes the hang of the node process|qs|6.3.0|6.2.4, 6.3.3, 6.4.1, 6.5.3, 6.6.1, 6.7.3, 6.8.3, 6.9.7, 6.10.3|
 |HIGH|[CVE-2022-0144](https://nvd.nist.gov/vuln/detail/CVE-2022-0144)|nodejs-shelljs: improper privilege management|shelljs|0.7.5|0.8.5|
 |HIGH|[CVE-2018-3737](https://nvd.nist.gov/vuln/detail/CVE-2018-3737)|nodejs-sshpk: ReDoS when parsing crafted invalid public keys in lib/formats/ssh.js|sshpk|1.10.1|1.13.2|
 |HIGH|[NSWG-ECO-401](https://nvd.nist.gov/vuln/detail/NSWG-ECO-401)|Denial of Service|sshpk|1.10.1|>=1.13.2|
@@ -195,11 +215,14 @@
 |HIGH|[CVE-2020-7746](https://nvd.nist.gov/vuln/detail/CVE-2020-7746)|chart.js: prototype pollution|chart.js|1.0.2|2.9.4|
 |HIGH|[CVE-2020-28458](https://nvd.nist.gov/vuln/detail/CVE-2020-28458)|datatables.net: prototype pollution if 'constructor' were used in a data property name|datatables.net|1.10.19|1.10.22|
 |HIGH|[CVE-2020-13822](https://nvd.nist.gov/vuln/detail/CVE-2020-13822)|nodejs-elliptic: improper encoding checks allows a certain degree of signature malleability in ECDSA|elliptic|6.4.0|6.5.3|
+|HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|nodejs-minimatch: ReDoS via the braceExpand function|minimatch|3.0.4|3.0.5|
 |HIGH|[CVE-2022-24785](https://nvd.nist.gov/vuln/detail/CVE-2022-24785)|Moment.js: Path traversal  in moment.locale|moment|2.24.0|2.29.2|
+|HIGH|[CVE-2022-31129](https://nvd.nist.gov/vuln/detail/CVE-2022-31129)|moment: inefficient parsing algorithm resulting in DoS|moment|2.24.0|2.29.4|
 |HIGH|[CVE-2018-16472](https://nvd.nist.gov/vuln/detail/CVE-2018-16472)|nodejs-cached-path-relative: prototype pollution due to injected properties on Object.prototype|cached-path-relative|1.0.1|>=1.0.2|
 |HIGH|[CVE-2021-23518](https://nvd.nist.gov/vuln/detail/CVE-2021-23518)|cached-path-relative: Prototype Pollution via the cache variable|cached-path-relative|1.0.1|1.1.0|
 |HIGH|[CVE-2020-7746](https://nvd.nist.gov/vuln/detail/CVE-2020-7746)|chart.js: prototype pollution|chart.js|1.0.2|2.9.4|
 |HIGH|[CVE-2020-28458](https://nvd.nist.gov/vuln/detail/CVE-2020-28458)|datatables.net: prototype pollution if 'constructor' were used in a data property name|datatables.net|1.10.16|1.10.22|
+|HIGH|[CVE-2017-20165](https://nvd.nist.gov/vuln/detail/CVE-2017-20165)|A vulnerability classified as problematic has been found in debug-js d ...|debug|0.7.4|3.1.0, 2.6.9|
 |HIGH|[CVE-2020-13822](https://nvd.nist.gov/vuln/detail/CVE-2020-13822)|nodejs-elliptic: improper encoding checks allows a certain degree of signature malleability in ECDSA|elliptic|6.4.0|6.5.3|
 |HIGH|[CVE-2020-28469](https://nvd.nist.gov/vuln/detail/CVE-2020-28469)|nodejs-glob-parent: Regular expression denial of service|glob-parent|2.0.0|5.1.2|
 |HIGH|[CVE-2020-28469](https://nvd.nist.gov/vuln/detail/CVE-2020-28469)|nodejs-glob-parent: Regular expression denial of service|glob-parent|3.1.0|5.1.2|
@@ -207,7 +230,9 @@
 |HIGH|[CVE-2022-1537](https://nvd.nist.gov/vuln/detail/CVE-2022-1537)|gruntjs: race condition leading to arbitrary file write|grunt|0.4.5|1.5.3|
 |HIGH|[CVE-2022-29167](https://nvd.nist.gov/vuln/detail/CVE-2022-29167)|hawk: REDoS in hawk.utils.parseHost() when parsing Host header|hawk|1.1.1|9.0.1|
 |HIGH|[CVE-2022-29167](https://nvd.nist.gov/vuln/detail/CVE-2022-29167)|hawk: REDoS in hawk.utils.parseHost() when parsing Host header|hawk|6.0.2|9.0.1|
+|HIGH|[CVE-2021-3820](https://nvd.nist.gov/vuln/detail/CVE-2021-3820)|inflect vulnerable to Inefficient Regular Expression Complexity|i|0.3.6|0.3.7|
 |HIGH|[CVE-2020-7788](https://nvd.nist.gov/vuln/detail/CVE-2020-7788)|nodejs-ini: Prototype pollution via malicious INI file|ini|1.3.4|1.3.6|
+|HIGH|[CVE-2018-25079](https://nvd.nist.gov/vuln/detail/CVE-2018-25079)|is-url: inefficient regular expression complexity|is-url|1.2.2|1.2.3|
 |HIGH|[GHSA-8j8c-7jfh-h6hx](https://nvd.nist.gov/vuln/detail/GHSA-8j8c-7jfh-h6hx)|Code Injection in js-yaml|js-yaml|2.0.5|3.13.1|
 |HIGH|[GHSA-8j8c-7jfh-h6hx](https://nvd.nist.gov/vuln/detail/GHSA-8j8c-7jfh-h6hx)|Code Injection in js-yaml|js-yaml|3.4.6|3.13.1|
 |HIGH|[GHSA-8j8c-7jfh-h6hx](https://nvd.nist.gov/vuln/detail/GHSA-8j8c-7jfh-h6hx)|Code Injection in js-yaml|js-yaml|3.6.1|3.13.1|
@@ -230,25 +255,31 @@
 |HIGH|[CVE-2020-8203](https://nvd.nist.gov/vuln/detail/CVE-2020-8203)|nodejs-lodash: prototype pollution in zipObjectDeep function|lodash|4.6.1|4.17.20|
 |HIGH|[CVE-2021-23337](https://nvd.nist.gov/vuln/detail/CVE-2021-23337)|nodejs-lodash: command injection via template|lodash|4.6.1|4.17.21|
 |HIGH|[CVE-2016-10540](https://nvd.nist.gov/vuln/detail/CVE-2016-10540)|Minimatch is a minimal matching utility that works by converting glob  ...|minimatch|0.2.14|3.0.2|
+|HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|nodejs-minimatch: ReDoS via the braceExpand function|minimatch|0.2.14|3.0.5|
 |HIGH|[NSWG-ECO-118](https://nvd.nist.gov/vuln/detail/NSWG-ECO-118)|Regular Expression Denial of Service|minimatch|0.2.14|>=3.0.2|
 |HIGH|[CVE-2016-10540](https://nvd.nist.gov/vuln/detail/CVE-2016-10540)|Minimatch is a minimal matching utility that works by converting glob  ...|minimatch|0.3.0|3.0.2|
+|HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|nodejs-minimatch: ReDoS via the braceExpand function|minimatch|0.3.0|3.0.5|
 |HIGH|[NSWG-ECO-118](https://nvd.nist.gov/vuln/detail/NSWG-ECO-118)|Regular Expression Denial of Service|minimatch|0.3.0|>=3.0.2|
 |HIGH|[CVE-2016-10540](https://nvd.nist.gov/vuln/detail/CVE-2016-10540)|Minimatch is a minimal matching utility that works by converting glob  ...|minimatch|2.0.10|3.0.2|
+|HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|nodejs-minimatch: ReDoS via the braceExpand function|minimatch|2.0.10|3.0.5|
 |HIGH|[NSWG-ECO-118](https://nvd.nist.gov/vuln/detail/NSWG-ECO-118)|Regular Expression Denial of Service|minimatch|2.0.10|>=3.0.2|
+|HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|nodejs-minimatch: ReDoS via the braceExpand function|minimatch|3.0.4|3.0.5|
 |HIGH|[CVE-2017-18214](https://nvd.nist.gov/vuln/detail/CVE-2017-18214)|nodejs-moment: Regular expression denial of service|moment|2.18.1|2.19.3|
 |HIGH|[CVE-2022-24785](https://nvd.nist.gov/vuln/detail/CVE-2022-24785)|Moment.js: Path traversal  in moment.locale|moment|2.18.1|2.29.2|
+|HIGH|[CVE-2022-31129](https://nvd.nist.gov/vuln/detail/CVE-2022-31129)|moment: inefficient parsing algorithm resulting in DoS|moment|2.18.1|2.29.4|
 |HIGH|[CVE-2020-7751](https://nvd.nist.gov/vuln/detail/CVE-2020-7751)|pathval before version 1.1.1 is vulnerable to prototype pollution. ...|pathval|0.1.1|1.1.1|
 |HIGH|[CVE-2014-10064](https://nvd.nist.gov/vuln/detail/CVE-2014-10064)|The qs module before 1.0.0 does not have an option or default for spec ...|qs|0.5.6|1.0.0|
 |HIGH|[CVE-2014-7191](https://nvd.nist.gov/vuln/detail/CVE-2014-7191)|nodejs-qs: Denial-of-Service Memory Exhaustion|qs|0.5.6|>= 1.x|
 |HIGH|[CVE-2017-1000048](https://nvd.nist.gov/vuln/detail/CVE-2017-1000048)|nodejs-qs: Prototype override protection bypass|qs|0.5.6|6.3.2, 6.2.3, 6.1.2, 6.0.4|
+|HIGH|[CVE-2022-24999](https://nvd.nist.gov/vuln/detail/CVE-2022-24999)|express: "qs" prototype poisoning causes the hang of the node process|qs|0.5.6|6.2.4, 6.3.3, 6.4.1, 6.5.3, 6.6.1, 6.7.3, 6.8.3, 6.9.7, 6.10.3|
 |HIGH|[CVE-2017-1000048](https://nvd.nist.gov/vuln/detail/CVE-2017-1000048)|nodejs-qs: Prototype override protection bypass|qs|1.0.2|6.3.2, 6.2.3, 6.1.2, 6.0.4|
+|HIGH|[CVE-2022-24999](https://nvd.nist.gov/vuln/detail/CVE-2022-24999)|express: "qs" prototype poisoning causes the hang of the node process|qs|1.0.2|6.2.4, 6.3.3, 6.4.1, 6.5.3, 6.6.1, 6.7.3, 6.8.3, 6.9.7, 6.10.3|
+|HIGH|[CVE-2022-24999](https://nvd.nist.gov/vuln/detail/CVE-2022-24999)|express: "qs" prototype poisoning causes the hang of the node process|qs|6.5.1|6.2.4, 6.3.3, 6.4.1, 6.5.3, 6.6.1, 6.7.3, 6.8.3, 6.9.7, 6.10.3|
 |HIGH|[CVE-2021-3795](https://nvd.nist.gov/vuln/detail/CVE-2021-3795)|semver-regex: inefficient regular expression complexity|semver-regex|1.0.0|4.0.1, 3.1.3|
 |HIGH|[CVE-2022-0144](https://nvd.nist.gov/vuln/detail/CVE-2022-0144)|nodejs-shelljs: improper privilege management|shelljs|0.3.0|0.8.5|
 |HIGH|[CVE-2018-3737](https://nvd.nist.gov/vuln/detail/CVE-2018-3737)|nodejs-sshpk: ReDoS when parsing crafted invalid public keys in lib/formats/ssh.js|sshpk|1.13.1|1.13.2|
 |HIGH|[NSWG-ECO-401](https://nvd.nist.gov/vuln/detail/NSWG-ECO-401)|Denial of Service|sshpk|1.13.1|>=1.13.2|
 |HIGH|[CVE-2021-33623](https://nvd.nist.gov/vuln/detail/CVE-2021-33623)|nodejs-trim-newlines: ReDoS in .end() method|trim-newlines|1.0.0|4.0.1, 3.0.1|
-|HIGH|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.6.0|1.12.1|
-|HIGH|[CVE-2021-23358](https://nvd.nist.gov/vuln/detail/CVE-2021-23358)|nodejs-underscore: Arbitrary code execution via the template function|underscore|1.7.0|1.12.1|
 |HIGH|[CVE-2020-7661](https://nvd.nist.gov/vuln/detail/CVE-2020-7661)|Regular expression denial of service in url-regex|url-regex|3.2.0||
 |MEDIUM|[CVE-2020-15366](https://nvd.nist.gov/vuln/detail/CVE-2020-15366)|nodejs-ajv: prototype pollution via crafted JSON schema in ajv.validate function|ajv|5.5.2|6.12.3|
 |MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2. ...|grunt|0.4.5|1.5.2|
@@ -257,6 +288,7 @@
 |MEDIUM|[NSWG-ECO-519](https://nvd.nist.gov/vuln/detail/NSWG-ECO-519)|Denial of Service|handlebars|1.3.0|>=4.6.0|
 |MEDIUM|[CVE-2015-8861](https://nvd.nist.gov/vuln/detail/CVE-2015-8861)|The handlebars package before 4.0.0 for Node.js allows remote attacker ...|handlebars|3.0.3|>=4.0.0|
 |MEDIUM|[NSWG-ECO-519](https://nvd.nist.gov/vuln/detail/NSWG-ECO-519)|Denial of Service|handlebars|3.0.3|>=4.6.0|
+|MEDIUM|[CVE-2020-26237](https://nvd.nist.gov/vuln/detail/CVE-2020-26237)|nodejs-highlight-js: prototype pollution via a crafted HTML code block|highlight.js|7.4.0|10.1.2, 9.18.2|
 |MEDIUM|[CVE-2021-23362](https://nvd.nist.gov/vuln/detail/CVE-2021-23362)|nodejs-hosted-git-info: Regular Expression denial of service via shortcutMatch in fromUrl()|hosted-git-info|2.7.1|2.8.9, 3.0.8|
 |MEDIUM|[CVE-2019-11358](https://nvd.nist.gov/vuln/detail/CVE-2019-11358)|jquery: Prototype pollution in object's prototype leading to denial of service, remote code executio|jquery|3.3.1|>=3.4.0|
 |MEDIUM|[CVE-2020-11022](https://nvd.nist.gov/vuln/detail/CVE-2020-11022)|jquery: Cross-site scripting due to improper injQuery.htmlPrefilter method|jquery|3.3.1|3.5.0|
@@ -286,11 +318,12 @@
 |MEDIUM|[CVE-2014-3743](https://nvd.nist.gov/vuln/detail/CVE-2014-3743)|Multiple cross-site scripting (XSS) vulnerabilities in the Marked modu ...|marked|0.2.10|>=0.3.1|
 |MEDIUM|[CVE-2015-1370](https://nvd.nist.gov/vuln/detail/CVE-2015-1370)|Incomplete blacklist vulnerability in marked 0.3.2 and earlier for Nod ...|marked|0.2.10|>=0.3.3|
 |MEDIUM|[CVE-2017-1000427](https://nvd.nist.gov/vuln/detail/CVE-2017-1000427)|marked version 0.3.6 and earlier is vulnerable to an XSS attack in the ...|marked|0.2.10|0.3.7|
-|MEDIUM|[GHSA-xf5p-87ch-gxw2](https://nvd.nist.gov/vuln/detail/GHSA-xf5p-87ch-gxw2)|Regular Expression Denial of Service in marked|marked|0.2.10|0.3.18|
 |MEDIUM|[NSWG-ECO-101](https://nvd.nist.gov/vuln/detail/NSWG-ECO-101)|Sanitization bypass using HTML Entities|marked|0.2.10|>=0.3.6|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|0.0.10|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|0.0.8|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|1.2.0|1.2.3, 0.2.1|
+|MEDIUM|[CVE-2017-20162](https://nvd.nist.gov/vuln/detail/CVE-2017-20162)|Vercel ms Inefficient Regular Expression Complexity vulnerability|ms|0.7.1|2.0.0|
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.87.0||
 |MEDIUM|[GHSA-64g7-mvw6-v9qj](https://nvd.nist.gov/vuln/detail/GHSA-64g7-mvw6-v9qj)|Improper Privilege Management in shelljs|shelljs|0.3.0|0.8.5|
 |MEDIUM|[CVE-2015-8858](https://nvd.nist.gov/vuln/detail/CVE-2015-8858)|The uglify-js package before 2.6.0 for Node.js allows attackers to cau ...|uglify-js|2.3.6|>=2.6.0|
 |MEDIUM|[GHSA-v2p6-4mp7-3r9v](https://nvd.nist.gov/vuln/detail/GHSA-v2p6-4mp7-3r9v)|Regular Expression Denial of Service in underscore.string|underscore.string|2.2.1|3.3.5|
@@ -304,7 +337,6 @@
 |MEDIUM|[CVE-2018-16492](https://nvd.nist.gov/vuln/detail/CVE-2018-16492)|nodejs-extend: Prototype pollution can allow attackers to modify object properties|extend|3.0.0|2.0.2, 3.0.2|
 |MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2. ...|grunt|1.0.1|1.5.2|
 |MEDIUM|[CVE-2021-23362](https://nvd.nist.gov/vuln/detail/CVE-2021-23362)|nodejs-hosted-git-info: Regular Expression denial of service via shortcutMatch in fromUrl()|hosted-git-info|2.1.5|2.8.9, 3.0.8|
-|MEDIUM|[CVE-2021-3820](https://nvd.nist.gov/vuln/detail/CVE-2021-3820)|Inefficient Regular Expression in inflect|i|0.3.5|0.3.7|
 |MEDIUM|[CVE-2018-1107](https://nvd.nist.gov/vuln/detail/CVE-2018-1107)|nodejs-is-my-json-valid: ReDoS when validating JSON fields with email format|is-my-json-valid|2.15.0|1.4.1, 2.17.2|
 |MEDIUM|[CVE-2019-11358](https://nvd.nist.gov/vuln/detail/CVE-2019-11358)|jquery: Prototype pollution in object's prototype leading to denial of service, remote code executio|jquery|3.1.1|>=3.4.0|
 |MEDIUM|[CVE-2020-11022](https://nvd.nist.gov/vuln/detail/CVE-2020-11022)|jquery: Cross-site scripting due to improper injQuery.htmlPrefilter method|jquery|3.1.1|3.5.0|
@@ -325,6 +357,7 @@
 |MEDIUM|[CVE-2017-16138](https://nvd.nist.gov/vuln/detail/CVE-2017-16138)|nodejs-mime: Regular expression Denial of Service|mime|1.3.4|2.0.3, 1.4.1|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|0.0.8|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|1.2.0|1.2.3, 0.2.1|
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.79.0||
 |MEDIUM|[GHSA-64g7-mvw6-v9qj](https://nvd.nist.gov/vuln/detail/GHSA-64g7-mvw6-v9qj)|Improper Privilege Management in shelljs|shelljs|0.3.0|0.8.5|
 |MEDIUM|[CVE-2018-21270](https://nvd.nist.gov/vuln/detail/CVE-2018-21270)|nodejs-stringstream: out-of-bounds read leading to uninitialized memory exposure|stringstream|0.0.5|0.0.6|
 |MEDIUM|[NSWG-ECO-422](https://nvd.nist.gov/vuln/detail/NSWG-ECO-422)|Out-of-bounds Read|stringstream|0.0.5|>=0.0.6|
@@ -342,6 +375,9 @@
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|0.0.10|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|0.0.8|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|1.2.0|1.2.3, 0.2.1|
+|MEDIUM|[CVE-2017-20162](https://nvd.nist.gov/vuln/detail/CVE-2017-20162)|Vercel ms Inefficient Regular Expression Complexity vulnerability|ms|0.7.1|2.0.0|
+|MEDIUM|[CVE-2017-20162](https://nvd.nist.gov/vuln/detail/CVE-2017-20162)|Vercel ms Inefficient Regular Expression Complexity vulnerability|ms|0.7.2|2.0.0|
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.78.0||
 |MEDIUM|[GHSA-64g7-mvw6-v9qj](https://nvd.nist.gov/vuln/detail/GHSA-64g7-mvw6-v9qj)|Improper Privilege Management in shelljs|shelljs|0.7.5|0.8.5|
 |MEDIUM|[CVE-2018-21270](https://nvd.nist.gov/vuln/detail/CVE-2018-21270)|nodejs-stringstream: out-of-bounds read leading to uninitialized memory exposure|stringstream|0.0.5|0.0.6|
 |MEDIUM|[NSWG-ECO-422](https://nvd.nist.gov/vuln/detail/NSWG-ECO-422)|Out-of-bounds Read|stringstream|0.0.5|>=0.0.6|
@@ -355,11 +391,13 @@
 |MEDIUM|[CVE-2021-41182](https://nvd.nist.gov/vuln/detail/CVE-2021-41182)|jquery-ui: XSS in the altField option of the datepicker widget|jquery-ui|1.12.1|1.13.0|
 |MEDIUM|[CVE-2021-41183](https://nvd.nist.gov/vuln/detail/CVE-2021-41183)|jquery-ui: XSS in *Text options of the datepicker widget|jquery-ui|1.12.1|1.13.0|
 |MEDIUM|[CVE-2021-41184](https://nvd.nist.gov/vuln/detail/CVE-2021-41184)|jquery-ui: XSS in the 'of' option of the .position() util|jquery-ui|1.12.1|1.13.0|
+|MEDIUM|[CVE-2022-31160](https://nvd.nist.gov/vuln/detail/CVE-2022-31160)|jqueryui: CVE-2022-31160|jquery-ui|1.12.1|1.13.2|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|0.0.8|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|1.2.0|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2017-16022](https://nvd.nist.gov/vuln/detail/CVE-2017-16022)|Cross-Site Scripting in morris.js|morris.js|0.5.0||
 |MEDIUM|[NSWG-ECO-307](https://nvd.nist.gov/vuln/detail/NSWG-ECO-307)|XSS in Hover Over Label Names|morris.js|0.5.0|<0.0.0|
 |MEDIUM|[CVE-2021-23343](https://nvd.nist.gov/vuln/detail/CVE-2021-23343)|nodejs-path-parse: ReDoS via splitDeviceRe, splitTailRe and splitPathRe|path-parse|1.0.5|1.0.7|
+|MEDIUM|[CVE-2016-10744](https://nvd.nist.gov/vuln/detail/CVE-2016-10744)|select2: XSS due to missing sanitization when HTML templates are used to display remotely-loaded dat|select2|4.0.5|4.0.6|
 |MEDIUM|[CVE-2020-15366](https://nvd.nist.gov/vuln/detail/CVE-2020-15366)|nodejs-ajv: prototype pollution via crafted JSON schema in ajv.validate function|ajv|5.2.3|6.12.3|
 |MEDIUM|[CVE-2018-3745](https://nvd.nist.gov/vuln/detail/CVE-2018-3745)|Out-of-bounds Read|atob|1.1.3|>=2.1.0|
 |MEDIUM|[CVE-2020-8244](https://nvd.nist.gov/vuln/detail/CVE-2020-8244)|nodejs-bl: buffer over-read vulnerability leads to corrupted BufferList which can result in uninitia|bl|1.2.1|2.2.1, 1.2.3, 4.0.3, 3.0.1|
@@ -372,17 +410,17 @@
 |MEDIUM|[CVE-2021-23445](https://nvd.nist.gov/vuln/detail/CVE-2021-23445)|This affects the package datatables.net before 1.11.3. If an array is  ...|datatables.net|1.10.16|1.11.3|
 |MEDIUM|[CVE-2020-28498](https://nvd.nist.gov/vuln/detail/CVE-2020-28498)|The package elliptic before 6.5.4 are vulnerable to Cryptographic Issu ...|elliptic|6.4.0|6.5.4|
 |MEDIUM|[CVE-2018-16492](https://nvd.nist.gov/vuln/detail/CVE-2018-16492)|nodejs-extend: Prototype pollution can allow attackers to modify object properties|extend|3.0.1|2.0.2, 3.0.2|
-|MEDIUM|[CVE-2022-33987](https://nvd.nist.gov/vuln/detail/CVE-2022-33987)|got: missing verification of requested URLs allows redirects to UNIX sockets|got|5.7.1|11.8.5, 12.1.0|
+|MEDIUM|[CVE-2022-33987](https://nvd.nist.gov/vuln/detail/CVE-2022-33987)|nodejs-got: missing verification of requested URLs allows redirects to UNIX sockets|got|5.7.1|11.8.5, 12.1.0|
 |MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2. ...|grunt|0.4.5|1.5.2|
 |MEDIUM|[CVE-2016-2515](https://nvd.nist.gov/vuln/detail/CVE-2016-2515)|nodejs-hawk: Long headers or URIs can cause minor DoS|hawk|1.1.1|>=3.1.3 < 4.0.0, >=4.1.1|
 |MEDIUM|[CVE-2021-23362](https://nvd.nist.gov/vuln/detail/CVE-2021-23362)|nodejs-hosted-git-info: Regular Expression denial of service via shortcutMatch in fromUrl()|hosted-git-info|2.5.0|2.8.9, 3.0.8|
-|MEDIUM|[CVE-2021-3820](https://nvd.nist.gov/vuln/detail/CVE-2021-3820)|Inefficient Regular Expression in inflect|i|0.3.6|0.3.7|
 |MEDIUM|[CVE-2019-11358](https://nvd.nist.gov/vuln/detail/CVE-2019-11358)|jquery: Prototype pollution in object's prototype leading to denial of service, remote code executio|jquery|3.2.1|>=3.4.0|
 |MEDIUM|[CVE-2020-11022](https://nvd.nist.gov/vuln/detail/CVE-2020-11022)|jquery: Cross-site scripting due to improper injQuery.htmlPrefilter method|jquery|3.2.1|3.5.0|
 |MEDIUM|[CVE-2020-11023](https://nvd.nist.gov/vuln/detail/CVE-2020-11023)|jquery: Untrusted code execution via <option> tag in HTML passed to DOM manipulation methods|jquery|3.2.1|3.5.0|
 |MEDIUM|[CVE-2021-41182](https://nvd.nist.gov/vuln/detail/CVE-2021-41182)|jquery-ui: XSS in the altField option of the datepicker widget|jquery-ui|1.12.1|1.13.0|
 |MEDIUM|[CVE-2021-41183](https://nvd.nist.gov/vuln/detail/CVE-2021-41183)|jquery-ui: XSS in *Text options of the datepicker widget|jquery-ui|1.12.1|1.13.0|
 |MEDIUM|[CVE-2021-41184](https://nvd.nist.gov/vuln/detail/CVE-2021-41184)|jquery-ui: XSS in the 'of' option of the .position() util|jquery-ui|1.12.1|1.13.0|
+|MEDIUM|[CVE-2022-31160](https://nvd.nist.gov/vuln/detail/CVE-2022-31160)|jqueryui: CVE-2022-31160|jquery-ui|1.12.1|1.13.2|
 |MEDIUM|[GHSA-2pr6-76vf-7546](https://nvd.nist.gov/vuln/detail/GHSA-2pr6-76vf-7546)|Denial of Service in js-yaml|js-yaml|2.0.5|3.13.0|
 |MEDIUM|[GHSA-2pr6-76vf-7546](https://nvd.nist.gov/vuln/detail/GHSA-2pr6-76vf-7546)|Denial of Service in js-yaml|js-yaml|3.4.6|3.13.0|
 |MEDIUM|[GHSA-2pr6-76vf-7546](https://nvd.nist.gov/vuln/detail/GHSA-2pr6-76vf-7546)|Denial of Service in js-yaml|js-yaml|3.6.1|3.13.0|
@@ -408,7 +446,10 @@
 |MEDIUM|[CVE-2021-23343](https://nvd.nist.gov/vuln/detail/CVE-2021-23343)|nodejs-path-parse: ReDoS via splitDeviceRe, splitTailRe and splitPathRe|path-parse|1.0.5|1.0.7|
 |MEDIUM|[NSWG-ECO-28](https://nvd.nist.gov/vuln/detail/NSWG-ECO-28)|Denial-of-Service Extended Event Loop Blocking|qs|0.5.6|>= 1.x|
 |MEDIUM|[CVE-2017-16026](https://nvd.nist.gov/vuln/detail/CVE-2017-16026)|nodejs-request: Remote Memory Exposure when a multipart request is made|request|2.40.0|2.68.0, 2.68.0|
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.40.0||
 |MEDIUM|[NSWG-ECO-309](https://nvd.nist.gov/vuln/detail/NSWG-ECO-309)|Remote Memory Exposure|request|2.40.0|>=2.68.0|
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.83.0||
+|MEDIUM|[CVE-2016-10744](https://nvd.nist.gov/vuln/detail/CVE-2016-10744)|select2: XSS due to missing sanitization when HTML templates are used to display remotely-loaded dat|select2|4.0.4|4.0.6|
 |MEDIUM|[GHSA-64g7-mvw6-v9qj](https://nvd.nist.gov/vuln/detail/GHSA-64g7-mvw6-v9qj)|Improper Privilege Management in shelljs|shelljs|0.3.0|0.8.5|
 |MEDIUM|[CVE-2018-21270](https://nvd.nist.gov/vuln/detail/CVE-2018-21270)|nodejs-stringstream: out-of-bounds read leading to uninitialized memory exposure|stringstream|0.0.5|0.0.6|
 |MEDIUM|[NSWG-ECO-422](https://nvd.nist.gov/vuln/detail/NSWG-ECO-422)|Out-of-bounds Read|stringstream|0.0.5|>=0.0.6|
@@ -419,7 +460,6 @@
 |MEDIUM|[GHSA-v2p6-4mp7-3r9v](https://nvd.nist.gov/vuln/detail/GHSA-v2p6-4mp7-3r9v)|Regular Expression Denial of Service in underscore.string|underscore.string|2.4.0|3.3.5|
 |LOW|[GHSA-wxhq-pm8v-cw75](https://nvd.nist.gov/vuln/detail/GHSA-wxhq-pm8v-cw75)|Regular Expression Denial of Service in clean-css|clean-css|3.4.28|4.1.11|
 |LOW|[CVE-2017-16137](https://nvd.nist.gov/vuln/detail/CVE-2017-16137)|nodejs-debug: Regular expression Denial of Service|debug|2.2.0|3.1.0, 2.6.9|
-|LOW|[CVE-2020-26237](https://nvd.nist.gov/vuln/detail/CVE-2020-26237)|nodejs-highlight-js: prototype pollution via a crafted HTML code block|highlight.js|7.4.0|10.1.2, 9.18.2|
 |LOW|[CVE-2018-3721](https://nvd.nist.gov/vuln/detail/CVE-2018-3721)|lodash: Prototype pollution in utilities function|lodash|0.9.2|>=4.17.5|
 |LOW|[CVE-2018-3721](https://nvd.nist.gov/vuln/detail/CVE-2018-3721)|lodash: Prototype pollution in utilities function|lodash|1.0.2|>=4.17.5|
 |LOW|[CVE-2018-3721](https://nvd.nist.gov/vuln/detail/CVE-2018-3721)|lodash: Prototype pollution in utilities function|lodash|1.3.1|>=4.17.5|
@@ -450,7 +490,7 @@
 |LOW|[GHSA-g95f-p29q-9xw4](https://nvd.nist.gov/vuln/detail/GHSA-g95f-p29q-9xw4)|Regular Expression Denial of Service in braces|braces|1.8.5|2.3.1|
 |LOW|[GHSA-wxhq-pm8v-cw75](https://nvd.nist.gov/vuln/detail/GHSA-wxhq-pm8v-cw75)|Regular Expression Denial of Service in clean-css|clean-css|2.2.23|4.1.11|
 |LOW|[GHSA-wxhq-pm8v-cw75](https://nvd.nist.gov/vuln/detail/GHSA-wxhq-pm8v-cw75)|Regular Expression Denial of Service in clean-css|clean-css|3.4.28|4.1.11|
-|LOW|[CVE-2016-10538](https://nvd.nist.gov/vuln/detail/CVE-2016-10538)|The package `node-cli` before 1.0.0 insecurely uses the lock_file and  ...|cli|0.6.6|1.0.0|
+|LOW|[CVE-2016-10538](https://nvd.nist.gov/vuln/detail/CVE-2016-10538)|Arbitrary File Write in cli|cli|0.6.6|1.0.0|
 |LOW|[NSWG-ECO-95](https://nvd.nist.gov/vuln/detail/NSWG-ECO-95)|Arbitrary File Write|cli|0.6.6|>=1.0.0|
 |LOW|[CVE-2017-16137](https://nvd.nist.gov/vuln/detail/CVE-2017-16137)|nodejs-debug: Regular expression Denial of Service|debug|0.7.4|3.1.0, 2.6.9|
 |LOW|[NSWG-ECO-408](https://nvd.nist.gov/vuln/detail/NSWG-ECO-408)|deep-extend prototype pollution|deep-extend|0.4.2|>=0.5.1|
@@ -467,4 +507,4 @@
 |LOW|[NSWG-ECO-445](https://nvd.nist.gov/vuln/detail/NSWG-ECO-445)|Out-of-bounds Read|utile|0.2.1||
 |UNKNOWN|[NSWG-ECO-487](https://nvd.nist.gov/vuln/detail/NSWG-ECO-487)|Arbitrary File Write Through Archive Extraction|bower|1.8.0|>=1.8.7|
 ***
-Date: 2022-07-05
+Date: 2023-04-12
