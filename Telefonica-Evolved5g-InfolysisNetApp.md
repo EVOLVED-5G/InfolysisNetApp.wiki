@@ -192,7 +192,7 @@
 |HIGH|[CVE-2020-8203](https://nvd.nist.gov/vuln/detail/CVE-2020-8203)|nodejs-lodash: prototype pollution in zipObjectDeep function|lodash|4.6.1|4.17.20|
 |HIGH|[CVE-2021-23337](https://nvd.nist.gov/vuln/detail/CVE-2021-23337)|nodejs-lodash: command injection via template|lodash|4.6.1|4.17.21|
 |HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|ReDoS via the braceExpand function|minimatch|3.0.4|3.0.5|
-|HIGH|[CVE-2020-7751](https://nvd.nist.gov/vuln/detail/CVE-2020-7751)|pathval before version 1.1.1 is vulnerable to prototype pollution. ...|pathval|0.1.1|1.1.1|
+|HIGH|[CVE-2020-7751](https://nvd.nist.gov/vuln/detail/CVE-2020-7751)|pathval before version 1.1.1 is vulnerable to prototype pollution.|pathval|0.1.1|1.1.1|
 |HIGH|[CVE-2022-24999](https://nvd.nist.gov/vuln/detail/CVE-2022-24999)|"qs" prototype poisoning causes the hang of the node process|qs|6.4.0|6.2.4, 6.3.3, 6.4.1, 6.5.3, 6.6.1, 6.7.3, 6.8.3, 6.9.7, 6.10.3|
 |HIGH|[CVE-2022-24999](https://nvd.nist.gov/vuln/detail/CVE-2022-24999)|"qs" prototype poisoning causes the hang of the node process|qs|6.5.2|6.2.4, 6.3.3, 6.4.1, 6.5.3, 6.6.1, 6.7.3, 6.8.3, 6.9.7, 6.10.3|
 |HIGH|[CVE-2022-0144](https://nvd.nist.gov/vuln/detail/CVE-2022-0144)|nodejs-shelljs: improper privilege management|shelljs|0.3.0|0.8.5|
@@ -420,8 +420,8 @@
 |HIGH|[CVE-2021-3803](https://nvd.nist.gov/vuln/detail/CVE-2021-3803)|nodejs-nth-check: inefficient regular expression complexity|nth-check|1.0.2|2.0.1|
 |HIGH|[CVE-2021-3795](https://nvd.nist.gov/vuln/detail/CVE-2021-3795)|semver-regex: inefficient regular expression complexity|semver-regex|2.0.0|4.0.1, 3.1.3|
 |MEDIUM|[CVE-2020-15366](https://nvd.nist.gov/vuln/detail/CVE-2020-15366)|nodejs-ajv: prototype pollution via crafted JSON schema in ajv.validate function|ajv|5.5.2|6.12.3|
-|MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2. ...|grunt|0.4.5|1.5.2|
-|MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2. ...|grunt|1.0.3|1.5.2|
+|MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2.|grunt|0.4.5|1.5.2|
+|MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2.|grunt|1.0.3|1.5.2|
 |MEDIUM|[CVE-2015-8861](https://nvd.nist.gov/vuln/detail/CVE-2015-8861)|The handlebars package before 4.0.0 for Node.js allows remote attacker ...|handlebars|1.3.0|>=4.0.0|
 |MEDIUM|[NSWG-ECO-519](https://nvd.nist.gov/vuln/detail/NSWG-ECO-519)|Denial of Service|handlebars|1.3.0|>=4.6.0|
 |MEDIUM|[CVE-2015-8861](https://nvd.nist.gov/vuln/detail/CVE-2015-8861)|The handlebars package before 4.0.0 for Node.js allows remote attacker ...|handlebars|3.0.3|>=4.0.0|
@@ -461,7 +461,7 @@
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|0.0.8|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|1.2.0|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2017-20162](https://nvd.nist.gov/vuln/detail/CVE-2017-20162)|Vercel ms Inefficient Regular Expression Complexity vulnerability|ms|0.7.1|2.0.0|
-|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.87.0||
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|The Request package through 2.88.1 for Node.js allows a bypass of SSRF ...|request|2.87.0||
 |MEDIUM|[GHSA-64g7-mvw6-v9qj](https://nvd.nist.gov/vuln/detail/GHSA-64g7-mvw6-v9qj)|Improper Privilege Management in shelljs|shelljs|0.3.0|0.8.5|
 |MEDIUM|[CVE-2015-8858](https://nvd.nist.gov/vuln/detail/CVE-2015-8858)|The uglify-js package before 2.6.0 for Node.js allows attackers to cau ...|uglify-js|2.3.6|>=2.6.0|
 |MEDIUM|[GHSA-v2p6-4mp7-3r9v](https://nvd.nist.gov/vuln/detail/GHSA-v2p6-4mp7-3r9v)|Regular Expression Denial of Service in underscore.string|underscore.string|2.2.1|3.3.5|
@@ -471,7 +471,7 @@
 |MEDIUM|[CVE-2020-15366](https://nvd.nist.gov/vuln/detail/CVE-2020-15366)|nodejs-ajv: prototype pollution via crafted JSON schema in ajv.validate function|ajv|4.11.8|6.12.3|
 |MEDIUM|[CVE-2020-15366](https://nvd.nist.gov/vuln/detail/CVE-2020-15366)|nodejs-ajv: prototype pollution via crafted JSON schema in ajv.validate function|ajv|6.10.0|6.12.3|
 |MEDIUM|[CVE-2020-8244](https://nvd.nist.gov/vuln/detail/CVE-2020-8244)|nodejs-bl: buffer over-read vulnerability leads to corrupted BufferList which can result in uninitia|bl|1.2.2|2.2.1, 1.2.3, 4.0.3, 3.0.1|
-|MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2. ...|grunt|1.0.4|1.5.2|
+|MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2.|grunt|1.0.4|1.5.2|
 |MEDIUM|[CVE-2021-23362](https://nvd.nist.gov/vuln/detail/CVE-2021-23362)|nodejs-hosted-git-info: Regular Expression denial of service via shortcutMatch in fromUrl()|hosted-git-info|2.7.1|2.8.9, 3.0.8|
 |MEDIUM|[CVE-2020-11022](https://nvd.nist.gov/vuln/detail/CVE-2020-11022)|jquery: Cross-site scripting due to improper injQuery.htmlPrefilter method|jquery|3.4.1|3.5.0|
 |MEDIUM|[CVE-2020-11023](https://nvd.nist.gov/vuln/detail/CVE-2020-11023)|jquery: Untrusted code execution via <option> tag in HTML passed to DOM manipulation methods|jquery|3.4.1|3.5.0|
@@ -484,8 +484,8 @@
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|0.0.8|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|1.2.0|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2021-23343](https://nvd.nist.gov/vuln/detail/CVE-2021-23343)|nodejs-path-parse: ReDoS via splitDeviceRe, splitTailRe and splitPathRe|path-parse|1.0.6|1.0.7|
-|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.81.0||
-|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.88.0||
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|The Request package through 2.88.1 for Node.js allows a bypass of SSRF ...|request|2.81.0||
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|The Request package through 2.88.1 for Node.js allows a bypass of SSRF ...|request|2.88.0||
 |MEDIUM|[GHSA-64g7-mvw6-v9qj](https://nvd.nist.gov/vuln/detail/GHSA-64g7-mvw6-v9qj)|Improper Privilege Management in shelljs|shelljs|0.3.0|0.8.5|
 |MEDIUM|[CVE-2020-15366](https://nvd.nist.gov/vuln/detail/CVE-2020-15366)|nodejs-ajv: prototype pollution via crafted JSON schema in ajv.validate function|ajv|6.10.2|6.12.3|
 |MEDIUM|[CVE-2020-28498](https://nvd.nist.gov/vuln/detail/CVE-2020-28498)|The package elliptic before 6.5.4 are vulnerable to Cryptographic Issu ...|elliptic|6.5.0|6.5.4|
@@ -494,8 +494,8 @@
 |MEDIUM|[CVE-2019-16769](https://nvd.nist.gov/vuln/detail/CVE-2019-16769)|npm-serialize-javascript: XSS via unsafe characters in serialized regular expressions|serialize-javascript|1.7.0|2.1.1|
 |MEDIUM|[CVE-2020-7608](https://nvd.nist.gov/vuln/detail/CVE-2020-7608)|nodejs-yargs-parser: prototype pollution vulnerability|yargs-parser|13.1.1|18.1.1, 5.0.1, 13.1.2, 15.0.1|
 |MEDIUM|[CVE-2020-15366](https://nvd.nist.gov/vuln/detail/CVE-2020-15366)|nodejs-ajv: prototype pollution via crafted JSON schema in ajv.validate function|ajv|5.5.2|6.12.3|
-|MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2. ...|grunt|0.4.5|1.5.2|
-|MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2. ...|grunt|1.0.3|1.5.2|
+|MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2.|grunt|0.4.5|1.5.2|
+|MEDIUM|[CVE-2022-0436](https://nvd.nist.gov/vuln/detail/CVE-2022-0436)|Path Traversal in GitHub repository gruntjs/grunt prior to 1.5.2.|grunt|1.0.3|1.5.2|
 |MEDIUM|[CVE-2015-8861](https://nvd.nist.gov/vuln/detail/CVE-2015-8861)|The handlebars package before 4.0.0 for Node.js allows remote attacker ...|handlebars|1.3.0|>=4.0.0|
 |MEDIUM|[NSWG-ECO-519](https://nvd.nist.gov/vuln/detail/NSWG-ECO-519)|Denial of Service|handlebars|1.3.0|>=4.6.0|
 |MEDIUM|[CVE-2015-8861](https://nvd.nist.gov/vuln/detail/CVE-2015-8861)|The handlebars package before 4.0.0 for Node.js allows remote attacker ...|handlebars|3.0.3|>=4.0.0|
@@ -535,7 +535,7 @@
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|0.0.8|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|1.2.0|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2017-20162](https://nvd.nist.gov/vuln/detail/CVE-2017-20162)|Vercel ms Inefficient Regular Expression Complexity vulnerability|ms|0.7.1|2.0.0|
-|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.87.0||
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|The Request package through 2.88.1 for Node.js allows a bypass of SSRF ...|request|2.87.0||
 |MEDIUM|[GHSA-64g7-mvw6-v9qj](https://nvd.nist.gov/vuln/detail/GHSA-64g7-mvw6-v9qj)|Improper Privilege Management in shelljs|shelljs|0.3.0|0.8.5|
 |MEDIUM|[CVE-2015-8858](https://nvd.nist.gov/vuln/detail/CVE-2015-8858)|The uglify-js package before 2.6.0 for Node.js allows attackers to cau ...|uglify-js|2.3.6|>=2.6.0|
 |MEDIUM|[GHSA-v2p6-4mp7-3r9v](https://nvd.nist.gov/vuln/detail/GHSA-v2p6-4mp7-3r9v)|Regular Expression Denial of Service in underscore.string|underscore.string|2.2.1|3.3.5|
@@ -564,8 +564,8 @@
 |MEDIUM|[CVE-2017-20162](https://nvd.nist.gov/vuln/detail/CVE-2017-20162)|Vercel ms Inefficient Regular Expression Complexity vulnerability|ms|0.7.1|2.0.0|
 |MEDIUM|[CVE-2017-20162](https://nvd.nist.gov/vuln/detail/CVE-2017-20162)|Vercel ms Inefficient Regular Expression Complexity vulnerability|ms|0.7.2|2.0.0|
 |MEDIUM|[CVE-2021-23343](https://nvd.nist.gov/vuln/detail/CVE-2021-23343)|nodejs-path-parse: ReDoS via splitDeviceRe, splitTailRe and splitPathRe|path-parse|1.0.5|1.0.7|
-|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.79.0||
-|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.81.0||
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|The Request package through 2.88.1 for Node.js allows a bypass of SSRF ...|request|2.79.0||
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|The Request package through 2.88.1 for Node.js allows a bypass of SSRF ...|request|2.81.0||
 |MEDIUM|[GHSA-64g7-mvw6-v9qj](https://nvd.nist.gov/vuln/detail/GHSA-64g7-mvw6-v9qj)|Improper Privilege Management in shelljs|shelljs|0.7.7|0.8.5|
 |MEDIUM|[CVE-2020-28481](https://nvd.nist.gov/vuln/detail/CVE-2020-28481)|Insecure defaults due to CORS misconfiguration in socket.io|socket.io|1.7.3|2.4.0|
 |MEDIUM|[CVE-2017-16226](https://nvd.nist.gov/vuln/detail/CVE-2017-16226)|Sandbox Breakout / Arbitrary Code Execution in static-eval|static-eval|0.2.4|2.0.0|
@@ -586,7 +586,7 @@
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|1.2.0|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2017-20162](https://nvd.nist.gov/vuln/detail/CVE-2017-20162)|Vercel ms Inefficient Regular Expression Complexity vulnerability|ms|0.7.1|2.0.0|
 |MEDIUM|[CVE-2017-20162](https://nvd.nist.gov/vuln/detail/CVE-2017-20162)|Vercel ms Inefficient Regular Expression Complexity vulnerability|ms|0.7.2|2.0.0|
-|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.78.0||
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|The Request package through 2.88.1 for Node.js allows a bypass of SSRF ...|request|2.78.0||
 |MEDIUM|[GHSA-64g7-mvw6-v9qj](https://nvd.nist.gov/vuln/detail/GHSA-64g7-mvw6-v9qj)|Improper Privilege Management in shelljs|shelljs|0.7.5|0.8.5|
 |MEDIUM|[CVE-2018-21270](https://nvd.nist.gov/vuln/detail/CVE-2018-21270)|nodejs-stringstream: out-of-bounds read leading to uninitialized memory exposure|stringstream|0.0.5|0.0.6|
 |MEDIUM|[NSWG-ECO-422](https://nvd.nist.gov/vuln/detail/NSWG-ECO-422)|Out-of-bounds Read|stringstream|0.0.5|>=0.0.6|
@@ -613,7 +613,7 @@
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|0.0.8|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|1.2.0|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2017-20162](https://nvd.nist.gov/vuln/detail/CVE-2017-20162)|Vercel ms Inefficient Regular Expression Complexity vulnerability|ms|0.7.1|2.0.0|
-|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|** UNSUPPORTED WHEN ASSIGNED ** The Request package through 2.88.1 for ...|request|2.75.0||
+|MEDIUM|[CVE-2023-28155](https://nvd.nist.gov/vuln/detail/CVE-2023-28155)|The Request package through 2.88.1 for Node.js allows a bypass of SSRF ...|request|2.75.0||
 |MEDIUM|[GHSA-64g7-mvw6-v9qj](https://nvd.nist.gov/vuln/detail/GHSA-64g7-mvw6-v9qj)|Improper Privilege Management in shelljs|shelljs|0.6.1|0.8.5|
 |MEDIUM|[GHSA-7xcx-6wjh-7xp2](https://nvd.nist.gov/vuln/detail/GHSA-7xcx-6wjh-7xp2)|Command Injection in standard-version|standard-version|2.4.0|8.0.1|
 |MEDIUM|[CVE-2018-21270](https://nvd.nist.gov/vuln/detail/CVE-2018-21270)|nodejs-stringstream: out-of-bounds read leading to uninitialized memory exposure|stringstream|0.0.5|0.0.6|
@@ -688,4 +688,4 @@
 |LOW|[CVE-2021-43307](https://nvd.nist.gov/vuln/detail/CVE-2021-43307)|Regular expression denial of service in semver-regex|semver-regex|2.0.0|4.0.3, 3.1.4|
 |UNKNOWN|[NSWG-ECO-487](https://nvd.nist.gov/vuln/detail/NSWG-ECO-487)|Arbitrary File Write Through Archive Extraction|bower|1.8.0|>=1.8.7|
 ***
-Date: 2023-04-27
+Date: 2023-05-04
