@@ -18,7 +18,7 @@
 |---|---|---|---|---|---|
 |CRITICAL|[CVE-2020-14001](https://nvd.nist.gov/vuln/detail/CVE-2020-14001)|rubygem-kramdown: processing template options inside documents allows unintended read access or embe|kramdown|1.17.0|>= 2.3.0|
 |CRITICAL|[CVE-2021-28834](https://nvd.nist.gov/vuln/detail/CVE-2021-28834)|rubygem-kramdown: allows arbitrary classes to be instantiated|kramdown|1.17.0|>= 2.3.1|
-|CRITICAL|[CVE-2022-37601](https://nvd.nist.gov/vuln/detail/CVE-2022-37601)|loader-utils: prototype pollution in function parseQuery in parseQuery.js|loader-utils|1.2.3|1.4.1, 2.0.3|
+|CRITICAL|[CVE-2022-37601](https://nvd.nist.gov/vuln/detail/CVE-2022-37601)|prototype pollution in function parseQuery in parseQuery.js|loader-utils|1.2.3|1.4.1, 2.0.3|
 |CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|prototype pollution|minimist|0.0.8|0.2.4, 1.2.6|
 |CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|prototype pollution|minimist|1.2.0|0.2.4, 1.2.6|
 |HIGH|[CVE-2021-32740](https://nvd.nist.gov/vuln/detail/CVE-2021-32740)|rubygem-addressable: ReDoS in templates|addressable|2.6.0|>= 2.8.0|
@@ -29,7 +29,7 @@
 |HIGH|[CVE-2020-13822](https://nvd.nist.gov/vuln/detail/CVE-2020-13822)|nodejs-elliptic: improper encoding checks allows a certain degree of signature malleability in ECDSA|elliptic|6.5.0|6.5.3|
 |HIGH|[CVE-2020-28469](https://nvd.nist.gov/vuln/detail/CVE-2020-28469)|nodejs-glob-parent: Regular expression denial of service|glob-parent|3.1.0|5.1.2|
 |HIGH|[CVE-2020-7788](https://nvd.nist.gov/vuln/detail/CVE-2020-7788)|nodejs-ini: Prototype pollution via malicious INI file|ini|1.3.5|1.3.6|
-|HIGH|[CVE-2022-46175](https://nvd.nist.gov/vuln/detail/CVE-2022-46175)|json5: Prototype Pollution in JSON5 via Parse Method|json5|1.0.1|1.0.2, 2.2.2|
+|HIGH|[CVE-2022-46175](https://nvd.nist.gov/vuln/detail/CVE-2022-46175)|Prototype Pollution in JSON5 via Parse Method|json5|1.0.1|1.0.2, 2.2.2|
 |HIGH|[CVE-2019-20149](https://nvd.nist.gov/vuln/detail/CVE-2019-20149)|nodejs-kind-of: ctorName in index.js allows external user input to overwrite certain internal attrib|kind-of|6.0.2|6.0.3|
 |HIGH|[CVE-2022-37599](https://nvd.nist.gov/vuln/detail/CVE-2022-37599)|A Regular expression denial of service (ReDoS) flaw was found in Funct ...|loader-utils|1.2.3|3.2.1, 2.0.4, 1.4.2|
 |HIGH|[CVE-2022-37603](https://nvd.nist.gov/vuln/detail/CVE-2022-37603)|loader-utils:Regular expression denial of service|loader-utils|1.2.3|3.2.1, 2.0.4, 1.4.2|
@@ -64,4 +64,4 @@
 |MEDIUM|[CVE-2017-16022](https://nvd.nist.gov/vuln/detail/CVE-2017-16022)|Cross-Site Scripting in morris.js|morris.js|0.5.0||
 |MEDIUM|[NSWG-ECO-307](https://nvd.nist.gov/vuln/detail/NSWG-ECO-307)|XSS in Hover Over Label Names|morris.js|0.5.0|<0.0.0|
 ***
-Date: 2023-05-04
+Date: 2023-05-23
