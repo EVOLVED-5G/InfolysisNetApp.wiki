@@ -32,7 +32,7 @@
 |HIGH|[CVE-2022-46175](https://nvd.nist.gov/vuln/detail/CVE-2022-46175)|Prototype Pollution in JSON5 via Parse Method|json5|1.0.1|1.0.2, 2.2.2|
 |HIGH|[CVE-2019-20149](https://nvd.nist.gov/vuln/detail/CVE-2019-20149)|nodejs-kind-of: ctorName in index.js allows external user input to overwrite certain internal attrib|kind-of|6.0.2|6.0.3|
 |HIGH|[CVE-2022-37599](https://nvd.nist.gov/vuln/detail/CVE-2022-37599)|regular expression denial of service in interpolateName.js|loader-utils|1.2.3|3.2.1, 2.0.4, 1.4.2|
-|HIGH|[CVE-2022-37603](https://nvd.nist.gov/vuln/detail/CVE-2022-37603)|loader-utils:Regular expression denial of service|loader-utils|1.2.3|3.2.1, 2.0.4, 1.4.2|
+|HIGH|[CVE-2022-37603](https://nvd.nist.gov/vuln/detail/CVE-2022-37603)|Regular expression denial of service|loader-utils|1.2.3|3.2.1, 2.0.4, 1.4.2|
 |HIGH|[CVE-2022-3517](https://nvd.nist.gov/vuln/detail/CVE-2022-3517)|ReDoS via the braceExpand function|minimatch|3.0.4|3.0.5|
 |HIGH|[CVE-2020-7660](https://nvd.nist.gov/vuln/detail/CVE-2020-7660)|allows remote attackers to inject arbitrary code via the function deleteFunctions within index.js|serialize-javascript|1.7.0|3.1.0|
 |HIGH|[CVE-2021-27290](https://nvd.nist.gov/vuln/detail/CVE-2021-27290)|nodejs-ssri: Regular expression DoS (ReDoS) when parsing malicious SRI in strict mode|ssri|6.0.1|8.0.1, 7.1.1, 6.0.2|
@@ -64,4 +64,4 @@
 |MEDIUM|[CVE-2017-16022](https://nvd.nist.gov/vuln/detail/CVE-2017-16022)|Cross-Site Scripting in morris.js|morris.js|0.5.0||
 |MEDIUM|[NSWG-ECO-307](https://nvd.nist.gov/vuln/detail/NSWG-ECO-307)|XSS in Hover Over Label Names|morris.js|0.5.0|<0.0.0|
 ***
-Date: 2023-05-25
+Date: 2023-06-01
