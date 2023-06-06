@@ -41,7 +41,7 @@
 |HIGH|[CVE-2021-37701](https://nvd.nist.gov/vuln/detail/CVE-2021-37701)|nodejs-tar: Insufficient symlink protection due to directory cache poisoning using symbolic links al|tar|4.4.10|6.1.7, 5.0.8, 4.4.16|
 |HIGH|[CVE-2021-37712](https://nvd.nist.gov/vuln/detail/CVE-2021-37712)|nodejs-tar: Insufficient symlink protection due to directory cache poisoning using symbolic links al|tar|4.4.10|6.1.9, 5.0.10, 4.4.18|
 |HIGH|[CVE-2021-37713](https://nvd.nist.gov/vuln/detail/CVE-2021-37713)|nodejs-tar: Arbitrary File Creation/Overwrite on Windows via insufficient relative path sanitization|tar|4.4.10|6.1.9, 5.0.10, 4.4.18|
-|HIGH|[CVE-2022-25858](https://nvd.nist.gov/vuln/detail/CVE-2022-25858)|terser: insecure use of regular expressions leads to ReDoS|terser|4.1.4|5.14.2, 4.8.1|
+|HIGH|[CVE-2022-25858](https://nvd.nist.gov/vuln/detail/CVE-2022-25858)|insecure use of regular expressions leads to ReDoS|terser|4.1.4|5.14.2, 4.8.1|
 |HIGH|[CVE-2020-7774](https://nvd.nist.gov/vuln/detail/CVE-2020-7774)|nodejs-y18n: prototype pollution vulnerability|y18n|4.0.0|5.0.5, 4.0.1, 3.2.2|
 |HIGH|[CVE-2022-24999](https://nvd.nist.gov/vuln/detail/CVE-2022-24999)|"qs" prototype poisoning causes the hang of the node process|qs|6.5.1|6.2.4, 6.3.3, 6.4.1, 6.5.3, 6.6.1, 6.7.3, 6.8.3, 6.9.7, 6.10.3|
 |HIGH|[CVE-2020-7662](https://nvd.nist.gov/vuln/detail/CVE-2020-7662)|npmjs-websocket-extensions: ReDoS vulnerability in Sec-WebSocket-Extensions parser|websocket-extensions|0.1.1|0.1.4|
@@ -64,4 +64,4 @@
 |MEDIUM|[CVE-2017-16022](https://nvd.nist.gov/vuln/detail/CVE-2017-16022)|Cross-Site Scripting in morris.js|morris.js|0.5.0||
 |MEDIUM|[NSWG-ECO-307](https://nvd.nist.gov/vuln/detail/NSWG-ECO-307)|XSS in Hover Over Label Names|morris.js|0.5.0|<0.0.0|
 ***
-Date: 2023-06-01
+Date: 2023-06-06
