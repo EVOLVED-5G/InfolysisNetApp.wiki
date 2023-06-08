@@ -6,7 +6,7 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 2 |
+| CRITICAL | 3 |
 | HIGH | 24 |
 | MEDIUM | 18 |
 
@@ -16,6 +16,7 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
+|CRITICAL|[CVE-2021-28834](https://nvd.nist.gov/vuln/detail/CVE-2021-28834)|rubygem-kramdown: allows arbitrary classes to be instantiated|kramdown|2.3.0|>= 2.3.1|
 |CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|prototype pollution|minimist|0.0.8|0.2.4, 1.2.6|
 |CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|prototype pollution|minimist|1.2.0|0.2.4, 1.2.6|
 |HIGH|[CVE-2021-32740](https://nvd.nist.gov/vuln/detail/CVE-2021-32740)|rubygem-addressable: ReDoS in templates|addressable|2.6.0|>= 2.8.0|
