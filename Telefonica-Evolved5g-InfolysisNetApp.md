@@ -6,9 +6,8 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 2 |
 | HIGH | 24 |
-| MEDIUM | 18 |
+| MEDIUM | 16 |
 
 ***
 
@@ -16,8 +15,6 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|prototype pollution|minimist|0.0.8|0.2.4, 1.2.6|
-|CRITICAL|[CVE-2021-44906](https://nvd.nist.gov/vuln/detail/CVE-2021-44906)|prototype pollution|minimist|1.2.0|0.2.4, 1.2.6|
 |HIGH|[CVE-2021-32740](https://nvd.nist.gov/vuln/detail/CVE-2021-32740)|rubygem-addressable: ReDoS in templates|addressable|2.6.0|>= 2.8.0|
 |HIGH|[GHSA-6chw-6frg-f759](https://nvd.nist.gov/vuln/detail/GHSA-6chw-6frg-f759)|Regular Expression Denial of Service in Acorn|acorn|6.3.0|5.7.4, 7.1.1, 6.4.1|
 |HIGH|[CVE-2021-3807](https://nvd.nist.gov/vuln/detail/CVE-2021-3807)|nodejs-ansi-regex: Regular expression denial of service (ReDoS) matching ANSI escape codes|ansi-regex|3.0.0|3.0.1, 4.1.1, 5.0.1, 6.0.1|
@@ -49,8 +46,6 @@
 |MEDIUM|[CVE-2020-11023](https://nvd.nist.gov/vuln/detail/CVE-2020-11023)|jquery: Untrusted code execution via <option> tag in HTML passed to DOM manipulation methods|jquery|3.4.1|3.5.0|
 |MEDIUM|[CVE-2020-15366](https://nvd.nist.gov/vuln/detail/CVE-2020-15366)|nodejs-ajv: prototype pollution via crafted JSON schema in ajv.validate function|ajv|6.10.2|6.12.3|
 |MEDIUM|[CVE-2020-28498](https://nvd.nist.gov/vuln/detail/CVE-2020-28498)|The package elliptic before 6.5.4 are vulnerable to Cryptographic Issu ...|elliptic|6.5.0|6.5.4|
-|MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|0.0.8|1.2.3, 0.2.1|
-|MEDIUM|[CVE-2020-7598](https://nvd.nist.gov/vuln/detail/CVE-2020-7598)|nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using|minimist|1.2.0|1.2.3, 0.2.1|
 |MEDIUM|[CVE-2019-16769](https://nvd.nist.gov/vuln/detail/CVE-2019-16769)|npm-serialize-javascript: XSS via unsafe characters in serialized regular expressions|serialize-javascript|1.7.0|2.1.1|
 |MEDIUM|[CVE-2020-7608](https://nvd.nist.gov/vuln/detail/CVE-2020-7608)|nodejs-yargs-parser: prototype pollution vulnerability|yargs-parser|13.1.1|18.1.1, 5.0.1, 13.1.2, 15.0.1|
 |MEDIUM|[CVE-2019-11358](https://nvd.nist.gov/vuln/detail/CVE-2019-11358)|jquery: Prototype pollution in object's prototype leading to denial of service, remote code executio|jquery|3.3.1|>=3.4.0|
