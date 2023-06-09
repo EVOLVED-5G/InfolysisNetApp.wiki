@@ -61,4 +61,4 @@
 |MEDIUM|[CVE-2017-16022](https://nvd.nist.gov/vuln/detail/CVE-2017-16022)|Cross-Site Scripting in morris.js|morris.js|0.5.0||
 |MEDIUM|[NSWG-ECO-307](https://nvd.nist.gov/vuln/detail/NSWG-ECO-307)|XSS in Hover Over Label Names|morris.js|0.5.0|<0.0.0|
 ***
-Date: 2023-06-08
+Date: 2023-06-09
