@@ -6,8 +6,9 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
+| CRITICAL | 1 |
 | HIGH | 24 |
-| MEDIUM | 21 |
+| MEDIUM | 22 |
 
 ***
 
@@ -15,6 +16,7 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
+|CRITICAL|[CVE-2023-45311](https://nvd.nist.gov/vuln/detail/CVE-2023-45311)|Code injection in fsevents|fsevents|1.2.9|1.2.11|
 |HIGH|[CVE-2021-32740](https://nvd.nist.gov/vuln/detail/CVE-2021-32740)|ReDoS in templates|addressable|2.6.0|>= 2.8.0|
 |HIGH|[GHSA-6chw-6frg-f759](https://nvd.nist.gov/vuln/detail/GHSA-6chw-6frg-f759)|Regular Expression Denial of Service in Acorn|acorn|6.3.0|5.7.4, 6.4.1, 7.1.1|
 |HIGH|[CVE-2021-3807](https://nvd.nist.gov/vuln/detail/CVE-2021-3807)|Regular expression denial of service (ReDoS) matching ANSI escape codes|ansi-regex|3.0.0|6.0.1, 5.0.1, 4.1.1, 3.0.1|
@@ -47,6 +49,7 @@
 |MEDIUM|[CVE-2020-11023](https://nvd.nist.gov/vuln/detail/CVE-2020-11023)|Untrusted code execution via <option> tag in HTML passed to DOM manipulation methods|jquery|3.4.1|3.5.0|
 |MEDIUM|[CVE-2020-23064](https://nvd.nist.gov/vuln/detail/CVE-2020-23064)|Cross-site scripting|jquery|3.4.1|3.5.0|
 |MEDIUM|[CVE-2020-15366](https://nvd.nist.gov/vuln/detail/CVE-2020-15366)|nodejs-ajv: prototype pollution via crafted JSON schema in ajv.validate function|ajv|6.10.2|6.12.3|
+|MEDIUM|[CVE-2017-16137](https://nvd.nist.gov/vuln/detail/CVE-2017-16137)|nodejs-debug: Regular expression Denial of Service|debug|3.2.6|2.6.9, 3.1.0, 3.2.7, 4.3.1|
 |MEDIUM|[CVE-2020-28498](https://nvd.nist.gov/vuln/detail/CVE-2020-28498)|The package elliptic before 6.5.4 are vulnerable to Cryptographic Issu ...|elliptic|6.5.0|6.5.4|
 |MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|Regular expression denial of service|semver|5.5.0|7.5.2, 6.3.1, 5.7.2|
 |MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|Regular expression denial of service|semver|5.7.1|7.5.2, 6.3.1, 5.7.2|
@@ -61,4 +64,4 @@
 |MEDIUM|[CVE-2017-16022](https://nvd.nist.gov/vuln/detail/CVE-2017-16022)|Cross-Site Scripting in morris.js|morris.js|0.5.0||
 |MEDIUM|[NSWG-ECO-307](https://nvd.nist.gov/vuln/detail/NSWG-ECO-307)|XSS in Hover Over Label Names|morris.js|0.5.0|<0.0.0|
 ***
-Date: 2023-09-27
+Date: 2023-10-18
