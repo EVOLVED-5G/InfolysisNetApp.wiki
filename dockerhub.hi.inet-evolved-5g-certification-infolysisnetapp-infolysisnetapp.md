@@ -677,4 +677,4 @@
 |LOW|[GHSA-v8gr-m533-ghj9](https://nvd.nist.gov/vuln/detail/GHSA-v8gr-m533-ghj9)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.4|
 |LOW|[CVE-2023-29159](https://nvd.nist.gov/vuln/detail/CVE-2023-29159)|Starlette has Path Traversal vulnerability in StaticFiles|starlette|0.16.0|0.27.0|
 ***
-Date: 2023-10-19
+Date: 2023-10-20
